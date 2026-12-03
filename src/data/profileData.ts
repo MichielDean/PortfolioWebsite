@@ -236,7 +236,7 @@ export const profileData: Profile = {
     { category: "Programming Languages", skills: ["C#/.NET", "Java", "TypeScript", "Python", "Node.js", "React", "Go", "FastAPI", "GraphQL"] },
     { category: "Test Frameworks & Tools", skills: ["Selenium", "Playwright", "Cypress", "Jest", "Puppeteer"] },
     { category: "Cloud & DevOps", skills: ["AWS", "Azure", "CI/CD", "Jenkins", "TeamCity", "GitHub Actions", "GitLab CI", "GitOps", "ArgoCD", "Kubernetes", "Docker", "Terraform", "Artifactory/Nexus", "Pipeline as Code", "Infrastructure as Code", "Helm Charts", "Blue-Green Deployments", "Feature Flags", "EC2", "S3", "AWS Lambda", "RDS", "EKS", "IAM / Security Groups", "Cloud Networking (VPC, Load Balancers, DNS, Service Discovery)", "Linux Systems"] },
-    { category: "Distributed Systems", skills: ["Microservices Architecture", "REST API Design", "Event-Driven Systems", "Caching/CDN Integration"] },
+    { category: "Distributed Systems", skills: ["Microservices Architecture", "Apache Kafka", "REST API Design", "Event-Driven Systems", "Caching/CDN Integration"] },
     { category: "Data & Databases", skills: ["Relational Databases (SQL Server, Oracle, MySQL, PostgreSQL)", "PostgreSQL (Administration & Schema Design)", "Data-Driven Engineering & Analytics"] },
     { category: "Observability & Reliability", skills: ["Datadog", "Grafana/Prometheus", "New Relic", "ELK/Splunk", "Developer Productivity", "Incident Response", "On-Call/SLOs", "Error Budgets / SLAs", "Root-Cause Diagnosis", "Post-Mortem / Blameless Reviews", "Pipeline Success Rate Tracking", "Pipeline Latency Optimization", "Build System Optimization"] },
     { category: "AI & Developer Tooling", skills: ["GitHub Copilot", "Claude Code", "Cursor", "LLM-assisted Development", "MCP Integration", "MCP Server Authoring", "Agent Orchestration", "Prompt Engineering", "RAG / Retrieval-Augmented Generation", "LLM Application Patterns", "Embeddings & Vector Search", "SQLite FTS5 / BM25", "Semantic Search", "Agent Memory Systems", "Autonomous Agents", "CDP / Browser Automation", "OpenAI / Anthropic / Ollama APIs", "AI Governance", "Developer Enablement", "Champions Network", "AI-native Onboarding", "Voice AI / Speech Processing"] },
@@ -286,6 +286,9 @@ export const profileData: Profile = {
                 "moreInfo": [
                   "Direct three engineering teams across the Triton Advertising stack — two development teams and the org-wide QA team — overseeing five scrum teams and 15+ engineers delivering products that serve millions of listeners and 100B+ monthly ad impressions.",
                   "Led migration from monolith to microservices, on-prem datacenter to Kubernetes, and legacy CI to a modern developer platform, decommissioning legacy systems and improving deployment velocity across the organization.",
+                  "Architected and ran Apache Kafka event streaming in production as part of the microservices migration, handling topic and schema design, producer/consumer services, and operation of streaming pipelines for the advertising platform.",
+                  "Architected and operated production AWS infrastructure (EC2, S3, Lambda, EKS, VPC networking) hosting platform services, from capacity and network design through day-to-day operations.",
+                  "Delivered production code alongside my teams in TypeScript (Node.js services) and Java, staying hands-on from architecture through deployment.",
                   "Built career development paths, conducted regular 1:1s, and hired 5+ engineers across development and QA, resulting in internal promotions and strong retention."
                 ]
               },
